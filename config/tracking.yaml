@@ -1,0 +1,28 @@
+mera_tracker:
+  ros__parameters:
+    # Engineering defaults for the scaled Burger simulation; validate experimentally.
+    rho1: 0.055
+    rho2: 0.35
+    delta1: 0.10
+    delta2: 3.0
+    beta: 0.03
+    v_limit: 0.18
+    omega_limit: 1.2
+    wheel_track: 0.160
+    trajectory: circle
+    radius: 0.35
+    angular_rate: 0.12
+    # With relative_to_initial_pose, these offsets are in the initial body frame.
+    relative_to_initial_pose: true
+    origin_x: 0.0
+    origin_y: 0.0
+    heading: 0.0
+    odom_topic: odom
+    cmd_vel_topic: cmd_vel
+    use_stamped_cmd_vel: false
+    cmd_frame_id: base_link
+    period_s: 0.02
+    odom_timeout_s: 0.5
+    duration_s: 120.0
+    output_dir: output
+    output_csv: tracking.csv

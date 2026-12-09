@@ -1,0 +1,19 @@
+# ROS 2 / colcon build artefacts
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local experiment outputs (keep the curated result/ directory tracked)
+output/
+*.tmp
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
